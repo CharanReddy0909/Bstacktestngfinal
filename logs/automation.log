@@ -1,0 +1,1959 @@
+2026-07-09 14:53:09 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 14:53:09 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 14:53:13 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 14:53:13 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:20 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:23 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:53:23 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:53:25 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:28 INFO  [main] LoginPage - Attempting login for username: invalid_user
+2026-07-09 14:53:28 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:53:29 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:32 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:53:32 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:53:34 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:36 INFO  [main] LoginPage - Attempting login for username: locked_user
+2026-07-09 14:53:36 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:53:38 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:42 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:53:42 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:53:44 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 14:53:44 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 14:53:44 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 14:53:44 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 14:53:46 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 14:53:46 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:51 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:54 INFO  [main] HomePage - Applying vendor filter: Apple
+2026-07-09 14:53:56 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:53:58 INFO  [main] ProductPage - Sorting products: Lowest to highest
+2026-07-09 14:54:00 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:03 INFO  [main] ProductPage - Sorting products: Lowest to highest
+2026-07-09 14:54:04 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 14:54:04 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 14:54:05 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 14:54:05 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 14:54:06 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 14:54:06 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:11 INFO  [main] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 14:54:11 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:14 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:17 INFO  [main] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 14:54:17 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:20 INFO  [main] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 14:54:21 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 14:54:21 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 14:54:21 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 14:54:21 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 14:54:23 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 14:54:23 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:28 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:32 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:37 INFO  [main] ScreenshotUtil - Screenshot saved: screenshots\screenshot_setup_check_20260709_145436_917.png
+2026-07-09 14:54:37 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 14:54:37 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 14:54:37 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 14:54:37 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 14:54:38 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 14:54:38 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:44 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:54:44 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:54:46 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:49 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:54:49 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:54:50 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:52 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:54:52 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:54:54 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:54:57 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:54:57 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:54:58 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:55:03 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:55:03 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:55:04 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:55:08 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:55:08 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:55:09 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 14:55:14 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 14:55:14 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 14:55:15 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 14:55:15 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 15:04:57 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:04:57 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 15:05:00 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 15:05:00 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:05:33 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:05:33 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 15:05:35 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 15:05:35 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:05:42 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:05:45 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:05:45 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:05:48 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:05:51 INFO  [main] LoginPage - Attempting login for username: invalid_user
+2026-07-09 15:05:51 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:05:52 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:05:55 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:05:55 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:05:57 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:05:58 INFO  [main] LoginPage - Attempting login for username: locked_user
+2026-07-09 15:05:58 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:06:00 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:03 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:06:03 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:06:05 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 15:06:05 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 15:06:07 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:06:07 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 15:06:08 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 15:06:08 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:16 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:18 INFO  [main] HomePage - Applying vendor filter: Apple
+2026-07-09 15:06:19 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:23 INFO  [main] ProductPage - Sorting products: Lowest to highest
+2026-07-09 15:06:24 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:27 INFO  [main] ProductPage - Sorting products: Lowest to highest
+2026-07-09 15:06:28 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 15:06:28 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 15:06:29 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:06:29 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 15:06:30 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 15:06:30 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:36 INFO  [main] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:06:36 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:40 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:44 INFO  [main] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:06:44 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:48 INFO  [main] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:06:49 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 15:06:49 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 15:06:49 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:06:49 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 15:06:50 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 15:06:50 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:55 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:06:58 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:02 INFO  [main] ScreenshotUtil - Screenshot saved: screenshots\screenshot_setup_check_20260709_150702_078.png
+2026-07-09 15:07:02 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 15:07:02 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 15:07:02 INFO  [main] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:07:02 INFO  [main] DriverFactory - Starting browser: chrome on thread: 1
+2026-07-09 15:07:03 INFO  [main] DriverFactory - chrome browser started successfully
+2026-07-09 15:07:03 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:09 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:09 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:11 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:14 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:14 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:15 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:18 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:18 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:19 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:23 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:23 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:24 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:27 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:27 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:28 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:31 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:31 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:33 INFO  [main] HomePage - Opening BStackDemo home page
+2026-07-09 15:07:36 INFO  [main] LoginPage - Attempting login for username: demouser
+2026-07-09 15:07:36 INFO  [main] LoginPage - Opening sign-in page
+2026-07-09 15:07:37 INFO  [main] BaseTest - Test class execution completed
+2026-07-09 15:07:37 INFO  [main] DriverFactory - Closing chrome browser
+2026-07-09 15:51:50 WARN  [main] TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Charan Reddy\git\Bstacktestngfinal-new\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-07-09 15:51:50 INFO  [main] Utils - [TestNG] Running:
+  C:\Users\Charan Reddy\git\Bstacktestngfinal-new\testng.xml
+
+2026-07-09 15:51:50 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 15:51:50 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:51:50 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 15:51:50 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 15:51:54 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 15:51:54 INFO  [TestNG-tests-1] TestListener - STARTED: addProductToCartTest
+2026-07-09 15:51:54 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:51:57 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 15:51:57 INFO  [TestNG-tests-2] TestListener - STARTED: addProductToCartTest
+2026-07-09 15:51:57 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:02 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:52:02 ERROR [TestNG-tests-1] TestListener - FAILED: addProductToCartTest
+2026-07-09 15:52:02 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Cart count did not increase expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.addProductToCartTest(CartTest.java:29)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:52:02 INFO  [TestNG-tests-1] ScreenshotUtil - Screenshot saved: screenshots\addProductToCartTest_20260709_155202_405.png
+2026-07-09 15:52:02 INFO  [TestNG-tests-1] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\addProductToCartTest_20260709_155202_405.png
+2026-07-09 15:52:02 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:52:02 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 15:52:03 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 15:52:03 INFO  [TestNG-tests-1] TestListener - STARTED: browserCompatibilityTest
+2026-07-09 15:52:03 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:04 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:52:04 INFO  [TestNG-tests-2] TestListener - PASSED: addProductToCartTest
+2026-07-09 15:52:04 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 15:52:04 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 15:52:06 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 15:52:06 INFO  [TestNG-tests-2] TestListener - STARTED: browserCompatibilityTest
+2026-07-09 15:52:06 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:16 INFO  [TestNG-tests-2] TestListener - PASSED: browserCompatibilityTest
+2026-07-09 15:52:16 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 15:52:16 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 15:52:16 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 15:52:16 INFO  [TestNG-tests-2] TestListener - STARTED: checkoutPageTest
+2026-07-09 15:52:16 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:17 INFO  [TestNG-tests-1] TestListener - PASSED: browserCompatibilityTest
+2026-07-09 15:52:17 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:52:17 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 15:52:18 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 15:52:18 INFO  [TestNG-tests-1] TestListener - STARTED: checkoutPageTest
+2026-07-09 15:52:18 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:21 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:52:21 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:52:23 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:52:23 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:52:27 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:52:27 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:52:27 INFO  [TestNG-tests-2] TestListener - PASSED: checkoutPageTest
+2026-07-09 15:52:27 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 15:52:27 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 15:52:28 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 15:52:28 INFO  [TestNG-tests-2] TestListener - STARTED: productListingTest
+2026-07-09 15:52:28 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:30 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:52:30 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:52:30 INFO  [TestNG-tests-1] TestListener - PASSED: checkoutPageTest
+2026-07-09 15:52:30 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:52:30 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 15:52:31 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 15:52:31 INFO  [TestNG-tests-1] TestListener - STARTED: productListingTest
+2026-07-09 15:52:31 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:33 INFO  [TestNG-tests-2] TestListener - PASSED: productListingTest
+2026-07-09 15:52:33 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 15:52:33 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 15:52:34 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 15:52:34 INFO  [TestNG-tests-2] TestListener - STARTED: registrationAndEmailValidationTest
+2026-07-09 15:52:34 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:37 INFO  [TestNG-tests-1] TestListener - PASSED: productListingTest
+2026-07-09 15:52:37 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 15:52:37 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 15:52:38 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 15:52:38 INFO  [TestNG-tests-1] TestListener - STARTED: registrationAndEmailValidationTest
+2026-07-09 15:52:38 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:39 INFO  [TestNG-tests-2] TestListener - PASSED: registrationAndEmailValidationTest
+2026-07-09 15:52:39 INFO  [TestNG-tests-2] TestListener - STARTED: addTwoProductsTest
+2026-07-09 15:52:39 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:42 INFO  [TestNG-tests-1] TestListener - PASSED: registrationAndEmailValidationTest
+2026-07-09 15:52:42 INFO  [TestNG-tests-1] TestListener - STARTED: addTwoProductsTest
+2026-07-09 15:52:42 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:52:43 INFO  [TestNG-tests-2] ProductPage - Adding product by index 0: iPhone 12
+2026-07-09 15:52:47 INFO  [TestNG-tests-1] ProductPage - Adding product by index 0: iPhone 12
+2026-07-09 15:53:00 INFO  [TestNG-tests-2] ProductPage - Adding product by index 1: iPhone 12 Mini
+2026-07-09 15:53:01 INFO  [TestNG-tests-2] TestListener - PASSED: addTwoProductsTest
+2026-07-09 15:53:01 INFO  [TestNG-tests-2] TestListener - STARTED: appleFilterTest
+2026-07-09 15:53:01 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:03 INFO  [TestNG-tests-2] HomePage - Applying vendor filter: Apple
+2026-07-09 15:53:04 INFO  [TestNG-tests-1] ProductPage - Adding product by index 1: iPhone 12 Mini
+2026-07-09 15:53:04 INFO  [TestNG-tests-1] TestListener - PASSED: addTwoProductsTest
+2026-07-09 15:53:04 INFO  [TestNG-tests-1] TestListener - STARTED: appleFilterTest
+2026-07-09 15:53:04 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:04 INFO  [TestNG-tests-2] ProductPage - Products displayed after Apple filter: [iPhone 12, iPhone 12 Mini, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 11, iPhone 11 Pro, iPhone XS, iPhone XR, iPhone XS Max]
+2026-07-09 15:53:04 INFO  [TestNG-tests-2] TestListener - PASSED: appleFilterTest
+2026-07-09 15:53:05 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:05 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:07 INFO  [TestNG-tests-1] HomePage - Applying vendor filter: Apple
+2026-07-09 15:53:07 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:07 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:53:09 INFO  [TestNG-tests-1] ProductPage - Products displayed after Apple filter: [iPhone 12, iPhone 12 Mini, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 11, iPhone 11 Pro, iPhone XS, iPhone XR, iPhone XS Max]
+2026-07-09 15:53:09 INFO  [TestNG-tests-1] TestListener - PASSED: appleFilterTest
+2026-07-09 15:53:09 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:09 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:11 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:11 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:53:12 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:12 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:12 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:15 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: invalid_user
+2026-07-09 15:53:15 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:53:16 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:16 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:16 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:19 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:19 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:19 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:19 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: invalid_user
+2026-07-09 15:53:19 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:53:22 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:22 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:53:23 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:23 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:23 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:25 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:25 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:53:26 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:26 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:26 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:29 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: locked_user
+2026-07-09 15:53:29 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:53:29 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:29 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 15:53:29 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:31 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: locked_user
+2026-07-09 15:53:31 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:53:33 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:33 INFO  [TestNG-tests-2] TestListener - STARTED: responsiveLayoutTest
+2026-07-09 15:53:33 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:35 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 15:53:35 INFO  [TestNG-tests-1] TestListener - STARTED: responsiveLayoutTest
+2026-07-09 15:53:35 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:36 INFO  [TestNG-tests-2] TestListener - PASSED: responsiveLayoutTest
+2026-07-09 15:53:36 INFO  [TestNG-tests-2] TestListener - STARTED: validShippingDetailsTest
+2026-07-09 15:53:36 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:38 INFO  [TestNG-tests-1] TestListener - PASSED: responsiveLayoutTest
+2026-07-09 15:53:38 INFO  [TestNG-tests-1] TestListener - STARTED: validShippingDetailsTest
+2026-07-09 15:53:38 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:38 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:38 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:53:41 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:41 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:53:43 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:53:43 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:53:44 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 15:53:44 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 15:53:44 ERROR [TestNG-tests-2] TestListener - FAILED: validShippingDetailsTest
+2026-07-09 15:53:44 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Validation error displayed for valid details expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.bstackdemo.tests.CheckoutTest.validShippingDetailsTest(CheckoutTest.java:112)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:53:44 INFO  [TestNG-tests-2] ScreenshotUtil - Screenshot saved: screenshots\validShippingDetailsTest_20260709_155344_690.png
+2026-07-09 15:53:44 INFO  [TestNG-tests-2] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\validShippingDetailsTest_20260709_155344_690.png
+2026-07-09 15:53:44 INFO  [TestNG-tests-2] TestListener - STARTED: cartQuantityTotalTest
+2026-07-09 15:53:44 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:46 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 15:53:47 ERROR [TestNG-tests-1] TestListener - FAILED: validShippingDetailsTest
+2026-07-09 15:53:47 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Validation error displayed for valid details expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.bstackdemo.tests.CheckoutTest.validShippingDetailsTest(CheckoutTest.java:112)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] ScreenshotUtil - Screenshot saved: screenshots\validShippingDetailsTest_20260709_155347_787.png
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\validShippingDetailsTest_20260709_155347_787.png
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] TestListener - STARTED: cartQuantityTotalTest
+2026-07-09 15:53:47 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:48 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:53:48 ERROR [TestNG-tests-2] TestListener - FAILED: cartQuantityTotalTest
+2026-07-09 15:53:48 ERROR [TestNG-tests-2] TestListener - Failure reason
+org.openqa.selenium.NoSuchElementException: No matching clickable cart element found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.45.0', revision: 'cd6a3cd cd6a3cdfca6970f62e5bc8344109d0fe0e2af05e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: driver.version: unknown
+	at com.bstackdemo.pages.CartPage.clickFirstAvailable(CartPage.java:587)
+	at com.bstackdemo.pages.CartPage.increaseQuantity(CartPage.java:401)
+	at com.bstackdemo.tests.CartTest.cartQuantityTotalTest(CartTest.java:136)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:53:48 INFO  [TestNG-tests-2] ScreenshotUtil - Screenshot saved: screenshots\cartQuantityTotalTest_20260709_155348_698.png
+2026-07-09 15:53:48 INFO  [TestNG-tests-2] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\cartQuantityTotalTest_20260709_155348_698.png
+2026-07-09 15:53:48 INFO  [TestNG-tests-2] TestListener - STARTED: logoutTest
+2026-07-09 15:53:48 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:51 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:51 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:53:51 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:53:51 ERROR [TestNG-tests-1] TestListener - FAILED: cartQuantityTotalTest
+2026-07-09 15:53:51 ERROR [TestNG-tests-1] TestListener - Failure reason
+org.openqa.selenium.NoSuchElementException: No matching clickable cart element found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.45.0', revision: 'cd6a3cd cd6a3cdfca6970f62e5bc8344109d0fe0e2af05e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: driver.version: unknown
+	at com.bstackdemo.pages.CartPage.clickFirstAvailable(CartPage.java:587)
+	at com.bstackdemo.pages.CartPage.increaseQuantity(CartPage.java:401)
+	at com.bstackdemo.tests.CartTest.cartQuantityTotalTest(CartTest.java:136)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:53:51 INFO  [TestNG-tests-1] ScreenshotUtil - Screenshot saved: screenshots\cartQuantityTotalTest_20260709_155351_704.png
+2026-07-09 15:53:51 INFO  [TestNG-tests-1] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\cartQuantityTotalTest_20260709_155351_704.png
+2026-07-09 15:53:51 INFO  [TestNG-tests-1] TestListener - STARTED: logoutTest
+2026-07-09 15:53:51 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:54 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:53:54 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:53:55 INFO  [TestNG-tests-2] TestListener - PASSED: logoutTest
+2026-07-09 15:53:55 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 15:53:55 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 15:53:56 INFO  [TestNG-tests-2] TestListener - STARTED: lowToHighSortTest
+2026-07-09 15:53:56 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:53:58 INFO  [TestNG-tests-1] TestListener - PASSED: logoutTest
+2026-07-09 15:53:58 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 15:53:58 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 15:53:59 INFO  [TestNG-tests-2] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 15:53:59 INFO  [TestNG-tests-1] TestListener - STARTED: lowToHighSortTest
+2026-07-09 15:53:59 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:01 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:02 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:02 INFO  [TestNG-tests-2] TestListener - PASSED: lowToHighSortTest
+2026-07-09 15:54:02 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:02 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:03 INFO  [TestNG-tests-1] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 15:54:05 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:05 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:54:06 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 799.0, 699.0, 699.0, 699.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:07 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:08 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:08 INFO  [TestNG-tests-1] TestListener - PASSED: lowToHighSortTest
+2026-07-09 15:54:08 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:08 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:10 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:10 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:54:10 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 15:54:11 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:11 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:11 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:11 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:11 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:11 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:54:13 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:13 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:54:16 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:16 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:54:17 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 15:54:17 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:17 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:17 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:17 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:18 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:18 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:54:19 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 15:54:20 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:20 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:20 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:20 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:21 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:21 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:54:22 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:22 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:27 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:27 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:27 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:54:28 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 15:54:28 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:28 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:28 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:28 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:32 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:32 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:54:32 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:32 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:54:37 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:37 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:54:37 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:37 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:54:37 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 15:54:38 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 15:54:38 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:38 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:38 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:38 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:38 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:38 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:38 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:38 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:40 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:40 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 15:54:42 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:42 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:54:45 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:46 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 15:54:46 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 15:54:47 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:47 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:47 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 15:54:47 INFO  [TestNG-tests-2] TestListener - STARTED: screenshotUtilityTest
+2026-07-09 15:54:47 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:47 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:47 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:54:48 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 15:54:48 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:49 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:49 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 15:54:49 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:49 ERROR [TestNG-tests-2] TestListener - FAILED: screenshotUtilityTest
+2026-07-09 15:54:49 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.bstackdemo.tests.CompatibilityTest.screenshotUtilityTest(CompatibilityTest.java:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:54:49 INFO  [TestNG-tests-2] TestListener - Failure screenshot: Driver is not available
+2026-07-09 15:54:49 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 15:54:49 INFO  [TestNG-tests-2] TestListener - STARTED: highToLowSortTest
+2026-07-09 15:54:49 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:54:51 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 15:54:51 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 15:54:52 INFO  [TestNG-tests-2] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 15:54:55 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:57 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:54:57 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:54:57 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 15:54:57 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 15:54:58 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 15:54:58 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 15:54:58 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 15:54:58 INFO  [TestNG-tests-1] TestListener - STARTED: screenshotUtilityTest
+2026-07-09 15:54:58 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:55:00 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:01 ERROR [TestNG-tests-1] TestListener - FAILED: screenshotUtilityTest
+2026-07-09 15:55:01 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.bstackdemo.tests.CompatibilityTest.screenshotUtilityTest(CompatibilityTest.java:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:55:01 INFO  [TestNG-tests-1] TestListener - Failure screenshot: Driver is not available
+2026-07-09 15:55:01 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 15:55:01 INFO  [TestNG-tests-1] TestListener - STARTED: highToLowSortTest
+2026-07-09 15:55:01 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:55:02 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:04 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:04 INFO  [TestNG-tests-1] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 15:55:07 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:07 WARN  [TestNG-tests-2] ProductPage - Sorting did not reach expected order within timeout
+2026-07-09 15:55:08 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 799.0, 699.0, 699.0, 699.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:08 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:08 ERROR [TestNG-tests-2] TestListener - FAILED: highToLowSortTest
+2026-07-09 15:55:08 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Products are not sorted high to low expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.ProductTest.highToLowSortTest(ProductTest.java:133)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:55:08 INFO  [TestNG-tests-2] TestListener - Failure screenshot: Driver is not available
+2026-07-09 15:55:08 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 15:55:08 INFO  [TestNG-tests-2] TestListener - STARTED: removeProductTest
+2026-07-09 15:55:08 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 15:55:09 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:11 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:12 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:55:12 ERROR [TestNG-tests-2] TestListener - FAILED: removeProductTest
+2026-07-09 15:55:12 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Product was not added before removal expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.removeProductTest(CartTest.java:171)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:55:12 INFO  [TestNG-tests-2] TestListener - Failure screenshot: Driver is not available
+2026-07-09 15:55:12 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 15:55:13 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:15 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:16 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:18 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:20 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:20 WARN  [TestNG-tests-1] ProductPage - Sorting did not reach expected order within timeout
+2026-07-09 15:55:21 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 15:55:21 ERROR [TestNG-tests-1] TestListener - FAILED: highToLowSortTest
+2026-07-09 15:55:21 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Products are not sorted high to low expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.ProductTest.highToLowSortTest(ProductTest.java:133)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:55:21 INFO  [TestNG-tests-1] TestListener - Failure screenshot: Driver is not available
+2026-07-09 15:55:21 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 15:55:21 INFO  [TestNG-tests-1] TestListener - STARTED: removeProductTest
+2026-07-09 15:55:21 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 15:55:24 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 15:55:24 ERROR [TestNG-tests-1] TestListener - FAILED: removeProductTest
+2026-07-09 15:55:24 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Product was not added before removal expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.removeProductTest(CartTest.java:171)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 15:55:24 INFO  [TestNG-tests-1] TestListener - Failure screenshot: Driver is not available
+2026-07-09 15:55:24 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 16:23:17 WARN  [main] TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Charan Reddy\git\Bstacktestngfinal-new\testng.xml] otherwise TestNG may fail or not work as expected.
+2026-07-09 16:23:17 INFO  [main] Utils - [TestNG] Running:
+  C:\Users\Charan Reddy\git\Bstacktestngfinal-new\testng.xml
+
+2026-07-09 16:23:18 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 16:23:18 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 16:23:18 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 16:23:18 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 16:23:19 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 16:23:19 INFO  [TestNG-tests-2] TestListener - STARTED: addProductToCartTest
+2026-07-09 16:23:19 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:27 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:23:27 ERROR [TestNG-tests-2] TestListener - FAILED: addProductToCartTest
+2026-07-09 16:23:27 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Cart count did not increase expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.addProductToCartTest(CartTest.java:29)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:23:27 INFO  [TestNG-tests-2] ScreenshotUtil - Screenshot saved: screenshots\addProductToCartTest_20260709_162327_478.png
+2026-07-09 16:23:27 INFO  [TestNG-tests-2] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\addProductToCartTest_20260709_162327_478.png
+2026-07-09 16:23:27 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 16:23:27 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 16:23:28 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 16:23:28 INFO  [TestNG-tests-2] TestListener - STARTED: browserCompatibilityTest
+2026-07-09 16:23:28 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:35 INFO  [TestNG-tests-2] TestListener - PASSED: browserCompatibilityTest
+2026-07-09 16:23:35 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 16:23:35 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 16:23:36 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 16:23:36 INFO  [TestNG-tests-2] TestListener - STARTED: checkoutPageTest
+2026-07-09 16:23:36 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:37 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 16:23:37 INFO  [TestNG-tests-1] TestListener - STARTED: addProductToCartTest
+2026-07-09 16:23:37 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:42 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:23:42 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:23:46 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:23:46 ERROR [TestNG-tests-1] TestListener - FAILED: addProductToCartTest
+2026-07-09 16:23:46 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Cart count did not increase expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.addProductToCartTest(CartTest.java:29)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:23:46 INFO  [TestNG-tests-1] ScreenshotUtil - Screenshot saved: screenshots\addProductToCartTest_20260709_162346_370.png
+2026-07-09 16:23:46 INFO  [TestNG-tests-1] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\addProductToCartTest_20260709_162346_370.png
+2026-07-09 16:23:46 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 16:23:46 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 16:23:47 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 16:23:47 INFO  [TestNG-tests-1] TestListener - STARTED: browserCompatibilityTest
+2026-07-09 16:23:47 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:49 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:23:49 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:23:49 INFO  [TestNG-tests-2] TestListener - PASSED: checkoutPageTest
+2026-07-09 16:23:49 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 16:23:49 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 16:23:50 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 16:23:50 INFO  [TestNG-tests-2] TestListener - STARTED: productListingTest
+2026-07-09 16:23:50 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:56 INFO  [TestNG-tests-1] TestListener - PASSED: browserCompatibilityTest
+2026-07-09 16:23:56 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 16:23:56 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 16:23:57 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 16:23:57 INFO  [TestNG-tests-1] TestListener - STARTED: checkoutPageTest
+2026-07-09 16:23:57 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:23:57 INFO  [TestNG-tests-2] TestListener - PASSED: productListingTest
+2026-07-09 16:23:57 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 16:23:57 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 16:23:58 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 16:23:58 INFO  [TestNG-tests-2] TestListener - STARTED: registrationAndEmailValidationTest
+2026-07-09 16:23:58 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:04 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:24:04 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:24:07 INFO  [TestNG-tests-2] TestListener - PASSED: registrationAndEmailValidationTest
+2026-07-09 16:24:07 INFO  [TestNG-tests-2] TestListener - STARTED: addTwoProductsTest
+2026-07-09 16:24:07 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:11 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:24:11 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:24:11 INFO  [TestNG-tests-1] TestListener - PASSED: checkoutPageTest
+2026-07-09 16:24:11 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 16:24:11 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 16:24:12 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 16:24:12 INFO  [TestNG-tests-1] TestListener - STARTED: productListingTest
+2026-07-09 16:24:12 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:13 INFO  [TestNG-tests-2] ProductPage - Adding product by index 0: iPhone 12
+2026-07-09 16:24:21 INFO  [TestNG-tests-1] TestListener - PASSED: productListingTest
+2026-07-09 16:24:21 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 16:24:21 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 16:24:22 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 16:24:22 INFO  [TestNG-tests-1] TestListener - STARTED: registrationAndEmailValidationTest
+2026-07-09 16:24:22 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:30 INFO  [TestNG-tests-2] ProductPage - Adding product by index 1: iPhone 12 Mini
+2026-07-09 16:24:31 INFO  [TestNG-tests-2] TestListener - PASSED: addTwoProductsTest
+2026-07-09 16:24:31 INFO  [TestNG-tests-2] TestListener - STARTED: appleFilterTest
+2026-07-09 16:24:31 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:33 INFO  [TestNG-tests-1] TestListener - PASSED: registrationAndEmailValidationTest
+2026-07-09 16:24:33 INFO  [TestNG-tests-1] TestListener - STARTED: addTwoProductsTest
+2026-07-09 16:24:33 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:39 INFO  [TestNG-tests-2] HomePage - Applying vendor filter: Apple
+2026-07-09 16:24:41 INFO  [TestNG-tests-2] ProductPage - Products displayed after Apple filter: [iPhone 12, iPhone 12 Mini, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 11, iPhone 11 Pro, iPhone XS, iPhone XR, iPhone XS Max]
+2026-07-09 16:24:41 INFO  [TestNG-tests-2] TestListener - PASSED: appleFilterTest
+2026-07-09 16:24:42 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:24:42 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:43 INFO  [TestNG-tests-1] ProductPage - Adding product by index 0: iPhone 12
+2026-07-09 16:24:50 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:24:50 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:24:56 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:24:56 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:24:56 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:24:59 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: invalid_user
+2026-07-09 16:24:59 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:25:00 INFO  [TestNG-tests-1] ProductPage - Adding product by index 1: iPhone 12 Mini
+2026-07-09 16:25:01 INFO  [TestNG-tests-1] TestListener - PASSED: addTwoProductsTest
+2026-07-09 16:25:01 INFO  [TestNG-tests-1] TestListener - STARTED: appleFilterTest
+2026-07-09 16:25:01 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:03 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:03 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:25:03 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:04 INFO  [TestNG-tests-1] HomePage - Applying vendor filter: Apple
+2026-07-09 16:25:05 INFO  [TestNG-tests-1] ProductPage - Products displayed after Apple filter: [iPhone 12, iPhone 12 Mini, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 11, iPhone 11 Pro, iPhone XS, iPhone XR, iPhone XS Max]
+2026-07-09 16:25:05 INFO  [TestNG-tests-1] TestListener - PASSED: appleFilterTest
+2026-07-09 16:25:05 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:25:05 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:07 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:07 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:25:11 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:11 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:25:11 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:12 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:12 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:25:15 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: locked_user
+2026-07-09 16:25:15 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:25:17 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:17 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:25:17 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:18 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:18 INFO  [TestNG-tests-2] TestListener - STARTED: responsiveLayoutTest
+2026-07-09 16:25:18 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:22 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: invalid_user
+2026-07-09 16:25:22 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:25:25 INFO  [TestNG-tests-2] TestListener - PASSED: responsiveLayoutTest
+2026-07-09 16:25:25 INFO  [TestNG-tests-2] TestListener - STARTED: validShippingDetailsTest
+2026-07-09 16:25:25 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:26 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:26 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:25:26 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:30 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:30 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:25:30 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:30 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:25:35 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:35 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 16:25:35 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:35 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:25:35 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:25:35 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 16:25:36 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 16:25:36 ERROR [TestNG-tests-2] TestListener - FAILED: validShippingDetailsTest
+2026-07-09 16:25:36 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Validation error displayed for valid details expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.bstackdemo.tests.CheckoutTest.validShippingDetailsTest(CheckoutTest.java:112)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:25:36 INFO  [TestNG-tests-2] ScreenshotUtil - Screenshot saved: screenshots\validShippingDetailsTest_20260709_162536_643.png
+2026-07-09 16:25:36 INFO  [TestNG-tests-2] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\validShippingDetailsTest_20260709_162536_643.png
+2026-07-09 16:25:36 INFO  [TestNG-tests-2] TestListener - STARTED: cartQuantityTotalTest
+2026-07-09 16:25:36 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:37 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: locked_user
+2026-07-09 16:25:37 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:25:40 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 16:25:40 INFO  [TestNG-tests-1] TestListener - STARTED: responsiveLayoutTest
+2026-07-09 16:25:40 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:40 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:25:41 ERROR [TestNG-tests-2] TestListener - FAILED: cartQuantityTotalTest
+2026-07-09 16:25:41 ERROR [TestNG-tests-2] TestListener - Failure reason
+org.openqa.selenium.NoSuchElementException: No matching clickable cart element found
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.45.0', revision: 'cd6a3cd cd6a3cdfca6970f62e5bc8344109d0fe0e2af05e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: driver.version: unknown
+	at com.bstackdemo.pages.CartPage.clickFirstAvailable(CartPage.java:587)
+	at com.bstackdemo.pages.CartPage.increaseQuantity(CartPage.java:401)
+	at com.bstackdemo.tests.CartTest.cartQuantityTotalTest(CartTest.java:136)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:25:41 INFO  [TestNG-tests-2] ScreenshotUtil - Screenshot saved: screenshots\cartQuantityTotalTest_20260709_162541_156.png
+2026-07-09 16:25:41 INFO  [TestNG-tests-2] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\cartQuantityTotalTest_20260709_162541_156.png
+2026-07-09 16:25:41 INFO  [TestNG-tests-2] TestListener - STARTED: logoutTest
+2026-07-09 16:25:41 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:44 INFO  [TestNG-tests-1] TestListener - PASSED: responsiveLayoutTest
+2026-07-09 16:25:44 INFO  [TestNG-tests-1] TestListener - STARTED: validShippingDetailsTest
+2026-07-09 16:25:44 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:45 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:45 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:25:46 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:46 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:25:49 INFO  [TestNG-tests-2] TestListener - PASSED: logoutTest
+2026-07-09 16:25:49 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 16:25:49 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 16:25:50 INFO  [TestNG-tests-2] TestListener - STARTED: lowToHighSortTest
+2026-07-09 16:25:50 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:52 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:25:52 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:25:52 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 16:25:52 INFO  [TestNG-tests-2] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 16:25:52 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 16:25:53 ERROR [TestNG-tests-1] TestListener - FAILED: validShippingDetailsTest
+2026-07-09 16:25:53 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Validation error displayed for valid details expected [false] but found [true]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertFalse(Assert.java:79)
+	at com.bstackdemo.tests.CheckoutTest.validShippingDetailsTest(CheckoutTest.java:112)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:25:53 INFO  [TestNG-tests-1] ScreenshotUtil - Screenshot saved: screenshots\validShippingDetailsTest_20260709_162553_081.png
+2026-07-09 16:25:53 INFO  [TestNG-tests-1] TestListener - Failure screenshot: C:\Users\Charan Reddy\git\Bstacktestngfinal-new\screenshots\validShippingDetailsTest_20260709_162553_081.png
+2026-07-09 16:25:53 INFO  [TestNG-tests-1] TestListener - STARTED: cartQuantityTotalTest
+2026-07-09 16:25:53 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:55 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:25:56 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:25:56 INFO  [TestNG-tests-1] TestListener - PASSED: cartQuantityTotalTest
+2026-07-09 16:25:56 INFO  [TestNG-tests-1] TestListener - STARTED: logoutTest
+2026-07-09 16:25:56 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:56 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:25:56 INFO  [TestNG-tests-2] TestListener - PASSED: lowToHighSortTest
+2026-07-09 16:25:56 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:25:56 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:25:59 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:25:59 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:26:01 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:01 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:26:03 INFO  [TestNG-tests-1] TestListener - PASSED: logoutTest
+2026-07-09 16:26:03 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 16:26:03 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 16:26:03 INFO  [TestNG-tests-1] TestListener - STARTED: lowToHighSortTest
+2026-07-09 16:26:03 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:06 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:06 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:26:06 INFO  [TestNG-tests-1] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 16:26:07 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 16:26:07 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:07 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:07 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:07 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:09 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:26:10 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:10 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:26:10 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:26:10 INFO  [TestNG-tests-1] TestListener - PASSED: lowToHighSortTest
+2026-07-09 16:26:10 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:10 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:13 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:13 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:26:15 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:15 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:26:16 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 16:26:16 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:16 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:16 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:16 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:18 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:18 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:26:19 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 16:26:19 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:19 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:26:19 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:20 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:20 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:20 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:22 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:22 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:26:24 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:25 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:26:25 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 16:26:25 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:25 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:25 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:25 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:27 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:27 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:26:28 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:28 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:26:28 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 16:26:29 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:29 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:29 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:29 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:32 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:32 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:26:33 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:33 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:26:33 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 16:26:34 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:34 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:34 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:34 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:36 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:36 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 16:26:37 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:37 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:26:37 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 16:26:38 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:38 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:38 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:38 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:41 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:41 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:26:42 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:42 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 16:26:42 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 16:26:43 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:43 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:43 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 16:26:43 INFO  [TestNG-tests-2] TestListener - STARTED: screenshotUtilityTest
+2026-07-09 16:26:43 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:46 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:46 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:26:46 ERROR [TestNG-tests-2] TestListener - FAILED: screenshotUtilityTest
+2026-07-09 16:26:46 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.bstackdemo.tests.CompatibilityTest.screenshotUtilityTest(CompatibilityTest.java:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:26:46 INFO  [TestNG-tests-2] TestListener - Failure screenshot: Driver is not available
+2026-07-09 16:26:46 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 16:26:46 INFO  [TestNG-tests-2] TestListener - STARTED: highToLowSortTest
+2026-07-09 16:26:46 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:46 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 16:26:47 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:47 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:47 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 16:26:47 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:51 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 16:26:51 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 16:26:51 INFO  [TestNG-tests-2] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 16:26:53 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:26:55 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:26:56 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:26:56 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 16:26:56 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 16:26:57 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 16:26:57 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 16:26:57 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 16:26:57 INFO  [TestNG-tests-1] TestListener - STARTED: screenshotUtilityTest
+2026-07-09 16:26:57 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:26:57 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:26:59 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:00 ERROR [TestNG-tests-1] TestListener - FAILED: screenshotUtilityTest
+2026-07-09 16:27:00 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at com.bstackdemo.tests.CompatibilityTest.screenshotUtilityTest(CompatibilityTest.java:83)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:27:00 INFO  [TestNG-tests-1] TestListener - Failure screenshot: Driver is not available
+2026-07-09 16:27:00 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 16:27:00 INFO  [TestNG-tests-1] TestListener - STARTED: highToLowSortTest
+2026-07-09 16:27:00 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:27:01 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:03 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:05 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:05 INFO  [TestNG-tests-1] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 16:27:07 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:07 WARN  [TestNG-tests-2] ProductPage - Sorting did not reach expected order within timeout
+2026-07-09 16:27:08 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:08 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:08 ERROR [TestNG-tests-2] TestListener - FAILED: highToLowSortTest
+2026-07-09 16:27:08 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Products are not sorted high to low expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.ProductTest.highToLowSortTest(ProductTest.java:133)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:27:08 INFO  [TestNG-tests-2] TestListener - Failure screenshot: Driver is not available
+2026-07-09 16:27:08 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 16:27:08 INFO  [TestNG-tests-2] TestListener - STARTED: removeProductTest
+2026-07-09 16:27:08 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 16:27:10 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:12 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:12 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:27:13 ERROR [TestNG-tests-2] TestListener - FAILED: removeProductTest
+2026-07-09 16:27:13 ERROR [TestNG-tests-2] TestListener - Failure reason
+java.lang.AssertionError: Product was not added before removal expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.removeProductTest(CartTest.java:171)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:27:13 INFO  [TestNG-tests-2] TestListener - Failure screenshot: Driver is not available
+2026-07-09 16:27:13 INFO  [TestNG-tests-2] BaseTest - Test class execution completed
+2026-07-09 16:27:14 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:16 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:17 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:19 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:21 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:21 WARN  [TestNG-tests-1] ProductPage - Sorting did not reach expected order within timeout
+2026-07-09 16:27:22 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 16:27:22 ERROR [TestNG-tests-1] TestListener - FAILED: highToLowSortTest
+2026-07-09 16:27:22 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Products are not sorted high to low expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.ProductTest.highToLowSortTest(ProductTest.java:133)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:27:22 INFO  [TestNG-tests-1] TestListener - Failure screenshot: Driver is not available
+2026-07-09 16:27:22 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 16:27:22 INFO  [TestNG-tests-1] TestListener - STARTED: removeProductTest
+2026-07-09 16:27:22 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 16:27:26 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 16:27:26 ERROR [TestNG-tests-1] TestListener - FAILED: removeProductTest
+2026-07-09 16:27:26 ERROR [TestNG-tests-1] TestListener - Failure reason
+java.lang.AssertionError: Product was not added before removal expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at com.bstackdemo.tests.CartTest.removeProductTest(CartTest.java:171)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-07-09 16:27:26 INFO  [TestNG-tests-1] TestListener - Failure screenshot: Driver is not available
+2026-07-09 16:27:26 INFO  [TestNG-tests-1] BaseTest - Test class execution completed
+2026-07-09 18:34:53 INFO  [main] Utils - [TestNG] Running:
+  C:\Users\Charan Reddy\git\Bstacktestngfinal-new\testng.xml
+
+2026-07-09 18:34:54 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:34:54 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:34:54 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:34:54 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:34:56 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:34:56 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:34:56 INFO  [TestNG-tests-2] TestListener - STARTED: addProductToCartTest
+2026-07-09 18:34:56 INFO  [TestNG-tests-1] TestListener - STARTED: addProductToCartTest
+2026-07-09 18:34:56 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:34:56 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:01 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:35:02 INFO  [TestNG-tests-1] TestListener - PASSED: addProductToCartTest
+2026-07-09 18:35:02 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:02 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:02 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:02 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:02 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:35:03 INFO  [TestNG-tests-2] TestListener - PASSED: addProductToCartTest
+2026-07-09 18:35:03 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:03 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:03 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:03 INFO  [TestNG-tests-1] TestListener - STARTED: browserCompatibilityTest
+2026-07-09 18:35:03 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:03 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:03 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:04 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:04 INFO  [TestNG-tests-2] TestListener - STARTED: browserCompatibilityTest
+2026-07-09 18:35:04 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:08 INFO  [TestNG-tests-1] TestListener - PASSED: browserCompatibilityTest
+2026-07-09 18:35:08 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:08 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:08 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:08 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:08 INFO  [TestNG-tests-2] TestListener - PASSED: browserCompatibilityTest
+2026-07-09 18:35:08 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:08 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:09 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:09 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:09 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:09 INFO  [TestNG-tests-1] TestListener - STARTED: checkoutPageTest
+2026-07-09 18:35:09 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:10 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:10 INFO  [TestNG-tests-2] TestListener - STARTED: checkoutPageTest
+2026-07-09 18:35:10 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:14 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:35:14 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:35:14 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:35:14 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:35:21 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:35:21 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:35:21 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:35:22 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:35:22 INFO  [TestNG-tests-1] TestListener - PASSED: checkoutPageTest
+2026-07-09 18:35:22 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:22 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:22 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:22 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:22 INFO  [TestNG-tests-2] TestListener - PASSED: checkoutPageTest
+2026-07-09 18:35:22 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:22 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:23 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:23 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:23 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:23 INFO  [TestNG-tests-1] TestListener - STARTED: productListingTest
+2026-07-09 18:35:23 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:24 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:24 INFO  [TestNG-tests-2] TestListener - STARTED: productListingTest
+2026-07-09 18:35:24 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:27 INFO  [TestNG-tests-1] TestListener - PASSED: productListingTest
+2026-07-09 18:35:27 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:27 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:28 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:28 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:28 INFO  [TestNG-tests-2] TestListener - PASSED: productListingTest
+2026-07-09 18:35:28 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:28 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:29 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:29 INFO  [TestNG-tests-1] TestListener - STARTED: registrationAndEmailValidationTest
+2026-07-09 18:35:29 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:29 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:29 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:30 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:30 INFO  [TestNG-tests-2] TestListener - STARTED: registrationAndEmailValidationTest
+2026-07-09 18:35:30 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:33 INFO  [TestNG-tests-1] TestListener - PASSED: registrationAndEmailValidationTest
+2026-07-09 18:35:33 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:33 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:33 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:33 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:33 INFO  [TestNG-tests-2] TestListener - PASSED: registrationAndEmailValidationTest
+2026-07-09 18:35:33 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:33 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:34 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:34 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:34 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:34 INFO  [TestNG-tests-1] TestListener - STARTED: addTwoProductsTest
+2026-07-09 18:35:34 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:35 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:35 INFO  [TestNG-tests-2] TestListener - STARTED: addTwoProductsTest
+2026-07-09 18:35:35 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:40 INFO  [TestNG-tests-2] ProductPage - Adding product by index 0: iPhone 12
+2026-07-09 18:35:41 INFO  [TestNG-tests-1] ProductPage - Adding product by index 0: iPhone 12
+2026-07-09 18:35:42 INFO  [TestNG-tests-2] ProductPage - Adding product by index 1: iPhone 12 Mini
+2026-07-09 18:35:43 INFO  [TestNG-tests-1] ProductPage - Adding product by index 1: iPhone 12 Mini
+2026-07-09 18:35:43 INFO  [TestNG-tests-2] TestListener - PASSED: addTwoProductsTest
+2026-07-09 18:35:43 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:43 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:43 INFO  [TestNG-tests-1] TestListener - PASSED: addTwoProductsTest
+2026-07-09 18:35:43 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:43 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:43 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:43 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:43 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:43 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:44 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:44 INFO  [TestNG-tests-1] TestListener - STARTED: appleFilterTest
+2026-07-09 18:35:44 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:44 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:44 INFO  [TestNG-tests-2] TestListener - STARTED: appleFilterTest
+2026-07-09 18:35:44 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:50 INFO  [TestNG-tests-2] HomePage - Applying vendor filter: Apple
+2026-07-09 18:35:50 INFO  [TestNG-tests-1] HomePage - Applying vendor filter: Apple
+2026-07-09 18:35:52 INFO  [TestNG-tests-2] ProductPage - Products displayed after Apple filter: [iPhone 12, iPhone 12 Mini, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 11, iPhone 11 Pro, iPhone XS, iPhone XR, iPhone XS Max]
+2026-07-09 18:35:52 INFO  [TestNG-tests-2] TestListener - PASSED: appleFilterTest
+2026-07-09 18:35:52 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:35:52 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:35:53 INFO  [TestNG-tests-1] ProductPage - Products displayed after Apple filter: [iPhone 12, iPhone 12 Mini, iPhone 12 Pro Max, iPhone 12 Pro, iPhone 11, iPhone 11 Pro, iPhone XS, iPhone XR, iPhone XS Max]
+2026-07-09 18:35:53 INFO  [TestNG-tests-1] TestListener - PASSED: appleFilterTest
+2026-07-09 18:35:53 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:35:53 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:35:54 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:35:54 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:35:54 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:35:54 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:35:55 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:35:55 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:35:55 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:55 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:35:55 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:35:55 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:35:59 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:35:59 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:36:00 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:36:00 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:36:04 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:04 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:36:04 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:36:05 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:36:05 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:36:05 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:05 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:36:05 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:36:05 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:36:05 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:36:06 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:36:06 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:36:06 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:07 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:36:07 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:36:07 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:10 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: invalid_user
+2026-07-09 18:36:10 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:36:12 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: invalid_user
+2026-07-09 18:36:12 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:36:15 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:15 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:36:15 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:36:15 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:36:15 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:36:16 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:36:16 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:36:16 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:17 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:17 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:36:17 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:36:17 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:36:17 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:36:18 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:36:18 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:36:18 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:21 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:36:21 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:36:23 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:36:23 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:36:26 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:26 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:36:26 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:36:26 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:36:26 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:36:27 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:36:27 INFO  [TestNG-tests-2] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:36:27 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:29 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:29 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:36:29 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:36:29 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:36:29 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:36:30 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:36:30 INFO  [TestNG-tests-1] TestListener - STARTED: loginDataDrivenTest
+2026-07-09 18:36:30 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:34 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: locked_user
+2026-07-09 18:36:34 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:36:35 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: locked_user
+2026-07-09 18:36:35 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:36:40 INFO  [TestNG-tests-2] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:40 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:36:40 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:36:40 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:36:40 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:36:40 INFO  [TestNG-tests-1] TestListener - PASSED: loginDataDrivenTest
+2026-07-09 18:36:40 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:36:40 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:36:40 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:36:40 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:36:41 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:36:41 INFO  [TestNG-tests-2] TestListener - STARTED: responsiveLayoutTest
+2026-07-09 18:36:41 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:42 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:36:42 INFO  [TestNG-tests-1] TestListener - STARTED: responsiveLayoutTest
+2026-07-09 18:36:42 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:46 INFO  [TestNG-tests-2] TestListener - PASSED: responsiveLayoutTest
+2026-07-09 18:36:46 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:36:46 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:36:47 INFO  [TestNG-tests-1] TestListener - PASSED: responsiveLayoutTest
+2026-07-09 18:36:47 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:36:47 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:36:47 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:36:47 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:36:47 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:36:47 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:36:48 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:36:48 INFO  [TestNG-tests-1] TestListener - STARTED: validShippingDetailsTest
+2026-07-09 18:36:48 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:48 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:36:48 INFO  [TestNG-tests-2] TestListener - STARTED: validShippingDetailsTest
+2026-07-09 18:36:48 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:36:53 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:36:53 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:36:53 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:36:53 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:37:00 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:37:00 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:37:00 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:37:00 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:37:01 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 18:37:01 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 18:37:02 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 18:37:02 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 18:37:02 INFO  [TestNG-tests-2] TestListener - PASSED: validShippingDetailsTest
+2026-07-09 18:37:02 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:37:02 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:37:03 INFO  [TestNG-tests-1] TestListener - PASSED: validShippingDetailsTest
+2026-07-09 18:37:03 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:37:03 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:37:03 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:37:03 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:37:03 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:37:03 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:37:04 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:37:04 INFO  [TestNG-tests-2] TestListener - STARTED: cartQuantityTotalTest
+2026-07-09 18:37:04 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:04 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:37:04 INFO  [TestNG-tests-1] TestListener - STARTED: cartQuantityTotalTest
+2026-07-09 18:37:04 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:10 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:37:10 INFO  [TestNG-tests-2] TestListener - PASSED: cartQuantityTotalTest
+2026-07-09 18:37:10 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:37:10 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:37:11 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:37:11 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:37:11 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:37:12 INFO  [TestNG-tests-1] TestListener - PASSED: cartQuantityTotalTest
+2026-07-09 18:37:12 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:37:12 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:37:12 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:37:12 INFO  [TestNG-tests-2] TestListener - STARTED: logoutTest
+2026-07-09 18:37:12 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:12 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:37:12 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:37:13 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:37:13 INFO  [TestNG-tests-1] TestListener - STARTED: logoutTest
+2026-07-09 18:37:13 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:16 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:37:16 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:37:18 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:37:18 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:37:21 INFO  [TestNG-tests-2] TestListener - PASSED: logoutTest
+2026-07-09 18:37:21 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:37:21 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:37:22 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:37:22 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:37:23 INFO  [TestNG-tests-1] TestListener - PASSED: logoutTest
+2026-07-09 18:37:23 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:37:23 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:37:23 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:37:23 INFO  [TestNG-tests-2] TestListener - STARTED: lowToHighSortTest
+2026-07-09 18:37:23 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:23 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:37:23 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:37:24 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:37:24 INFO  [TestNG-tests-1] TestListener - STARTED: lowToHighSortTest
+2026-07-09 18:37:24 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:27 INFO  [TestNG-tests-2] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 18:37:29 INFO  [TestNG-tests-1] ProductPage - Sorting products using option: Lowest to highest
+2026-07-09 18:37:31 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 18:37:33 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 18:37:33 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 18:37:33 INFO  [TestNG-tests-2] TestListener - PASSED: lowToHighSortTest
+2026-07-09 18:37:33 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:37:33 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:37:34 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:37:34 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:37:35 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:37:35 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:37:35 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:35 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [399.0, 429.0, 499.0, 499.0, 549.0, 599.0, 599.0, 599.0, 649.0, 699.0, 699.0, 699.0, 799.0, 799.0, 899.0, 899.0, 899.0, 899.0, 999.0, 999.0, 999.0, 1099.0, 1199.0, 1299.0, 1399.0]
+2026-07-09 18:37:35 INFO  [TestNG-tests-1] TestListener - PASSED: lowToHighSortTest
+2026-07-09 18:37:35 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:37:35 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:37:35 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:37:35 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:37:36 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:37:36 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:37:36 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:38 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:37:38 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:37:40 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:37:40 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:37:45 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:37:45 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:37:46 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 18:37:47 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 18:37:47 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:37:47 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:37:47 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:37:47 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:37:47 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:37:48 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:37:48 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:37:48 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 18:37:49 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:37:49 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:37:49 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:50 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 18:37:50 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:37:50 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:37:50 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:37:50 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:37:50 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:37:51 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:37:51 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:37:51 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:37:54 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:37:54 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:37:56 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:37:56 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:38:01 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:01 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:38:02 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 18:38:03 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:03 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:03 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:38:03 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:38:03 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:03 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:38:04 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:38:04 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:38:04 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 18:38:05 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:38:05 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:38:05 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:05 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:06 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:06 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:38:06 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:38:06 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:38:06 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:38:07 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:38:07 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:38:07 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:09 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:38:09 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:38:12 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:38:12 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:38:16 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:17 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:38:17 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 18:38:18 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:18 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:18 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:38:18 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:38:19 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:19 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:38:19 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:38:19 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:38:20 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 18:38:20 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:38:20 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:38:20 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:21 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:21 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:21 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:38:21 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:38:22 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:38:22 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:38:23 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:38:23 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:38:23 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:25 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:38:25 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:38:28 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:38:28 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:38:32 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:32 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:38:33 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 18:38:34 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:34 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:34 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:38:34 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:38:35 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:35 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:38:35 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:38:35 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:38:36 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 18:38:36 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:38:36 INFO  [TestNG-tests-2] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:38:36 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:37 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:37 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:37 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:38:37 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:38:38 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:38:38 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:38:38 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:38:38 INFO  [TestNG-tests-1] TestListener - STARTED: missingCheckoutFieldTest
+2026-07-09 18:38:38 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:41 INFO  [TestNG-tests-2] LoginPage - Attempting login for username: demouser
+2026-07-09 18:38:41 INFO  [TestNG-tests-2] LoginPage - Opening sign-in page
+2026-07-09 18:38:44 INFO  [TestNG-tests-1] LoginPage - Attempting login for username: demouser
+2026-07-09 18:38:44 INFO  [TestNG-tests-1] LoginPage - Opening sign-in page
+2026-07-09 18:38:48 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:48 INFO  [TestNG-tests-2] CartPage - Proceeding to checkout
+2026-07-09 18:38:49 INFO  [TestNG-tests-2] CheckoutPage - Entering shipping details
+2026-07-09 18:38:50 INFO  [TestNG-tests-2] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:50 INFO  [TestNG-tests-2] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:50 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:38:50 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:38:51 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:38:51 INFO  [TestNG-tests-1] CartPage - Proceeding to checkout
+2026-07-09 18:38:51 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:38:51 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:38:51 INFO  [TestNG-tests-1] CheckoutPage - Entering shipping details
+2026-07-09 18:38:52 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:38:52 INFO  [TestNG-tests-2] TestListener - STARTED: screenshotUtilityTest
+2026-07-09 18:38:52 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:53 INFO  [TestNG-tests-1] CheckoutPage - Submitting shipping details
+2026-07-09 18:38:53 INFO  [TestNG-tests-1] TestListener - PASSED: missingCheckoutFieldTest
+2026-07-09 18:38:53 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:38:53 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:38:54 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:38:54 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:38:54 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:38:54 INFO  [TestNG-tests-1] TestListener - STARTED: screenshotUtilityTest
+2026-07-09 18:38:54 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:57 INFO  [TestNG-tests-2] ScreenshotUtil - Screenshot saved: screenshots\screenshot_setup_check_20260709_183857_422.png
+2026-07-09 18:38:57 INFO  [TestNG-tests-2] TestListener - PASSED: screenshotUtilityTest
+2026-07-09 18:38:57 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:38:57 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:38:57 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:38:57 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:38:59 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:38:59 INFO  [TestNG-tests-2] TestListener - STARTED: highToLowSortTest
+2026-07-09 18:38:59 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:38:59 INFO  [TestNG-tests-1] ScreenshotUtil - Screenshot saved: screenshots\screenshot_setup_check_20260709_183859_447.png
+2026-07-09 18:38:59 INFO  [TestNG-tests-1] TestListener - PASSED: screenshotUtilityTest
+2026-07-09 18:38:59 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:38:59 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:38:59 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:38:59 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:39:00 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:39:00 INFO  [TestNG-tests-1] TestListener - STARTED: highToLowSortTest
+2026-07-09 18:39:00 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:39:02 INFO  [TestNG-tests-2] ProductPage - Sorting products using option: Highest to lowest
+2026-07-09 18:39:05 INFO  [TestNG-tests-1] ProductPage - Sorting products using option: Highest to lowest
+2026-07-09 18:39:07 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [1399.0, 1299.0, 1199.0, 1099.0, 999.0, 999.0, 999.0, 899.0, 899.0, 899.0, 899.0, 799.0, 799.0, 699.0, 699.0, 699.0, 649.0, 599.0, 599.0, 599.0, 549.0, 499.0, 499.0, 429.0, 399.0]
+2026-07-09 18:39:09 INFO  [TestNG-tests-2] ProductPage - Displayed product prices: [1399.0, 1299.0, 1199.0, 1099.0, 999.0, 999.0, 999.0, 899.0, 899.0, 899.0, 899.0, 799.0, 799.0, 699.0, 699.0, 699.0, 649.0, 599.0, 599.0, 599.0, 549.0, 499.0, 499.0, 429.0, 399.0]
+2026-07-09 18:39:09 INFO  [TestNG-tests-2] TestListener - PASSED: highToLowSortTest
+2026-07-09 18:39:09 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:39:09 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:39:09 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [1399.0, 1299.0, 1199.0, 1099.0, 999.0, 999.0, 999.0, 899.0, 899.0, 899.0, 899.0, 799.0, 799.0, 699.0, 699.0, 699.0, 649.0, 599.0, 599.0, 599.0, 549.0, 499.0, 499.0, 429.0, 399.0]
+2026-07-09 18:39:09 INFO  [TestNG-tests-2] BaseTest - Test setup started for browser: edge
+2026-07-09 18:39:09 INFO  [TestNG-tests-2] DriverFactory - Starting browser: edge on thread: 44
+2026-07-09 18:39:10 INFO  [TestNG-tests-2] DriverFactory - edge browser started successfully
+2026-07-09 18:39:10 INFO  [TestNG-tests-2] TestListener - STARTED: removeProductTest
+2026-07-09 18:39:10 INFO  [TestNG-tests-2] HomePage - Opening BStackDemo home page
+2026-07-09 18:39:11 INFO  [TestNG-tests-1] ProductPage - Displayed product prices: [1399.0, 1299.0, 1199.0, 1099.0, 999.0, 999.0, 999.0, 899.0, 899.0, 899.0, 899.0, 799.0, 799.0, 699.0, 699.0, 699.0, 649.0, 599.0, 599.0, 599.0, 549.0, 499.0, 499.0, 429.0, 399.0]
+2026-07-09 18:39:11 INFO  [TestNG-tests-1] TestListener - PASSED: highToLowSortTest
+2026-07-09 18:39:11 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:39:11 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser
+2026-07-09 18:39:11 INFO  [TestNG-tests-1] BaseTest - Test setup started for browser: chrome
+2026-07-09 18:39:11 INFO  [TestNG-tests-1] DriverFactory - Starting browser: chrome on thread: 43
+2026-07-09 18:39:12 INFO  [TestNG-tests-1] DriverFactory - chrome browser started successfully
+2026-07-09 18:39:12 INFO  [TestNG-tests-1] TestListener - STARTED: removeProductTest
+2026-07-09 18:39:12 INFO  [TestNG-tests-1] HomePage - Opening BStackDemo home page
+2026-07-09 18:39:18 INFO  [TestNG-tests-2] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:39:18 INFO  [TestNG-tests-2] TestListener - PASSED: removeProductTest
+2026-07-09 18:39:18 INFO  [TestNG-tests-2] BaseTest - Test execution completed
+2026-07-09 18:39:18 INFO  [TestNG-tests-2] DriverFactory - Closing edge browser
+2026-07-09 18:39:20 INFO  [TestNG-tests-1] ProductPage - Adding product to cart: iPhone 12
+2026-07-09 18:39:21 INFO  [TestNG-tests-1] TestListener - PASSED: removeProductTest
+2026-07-09 18:39:21 INFO  [TestNG-tests-1] BaseTest - Test execution completed
+2026-07-09 18:39:21 INFO  [TestNG-tests-1] DriverFactory - Closing chrome browser

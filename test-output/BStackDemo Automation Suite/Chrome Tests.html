@@ -1,0 +1,200 @@
+<html>
+<head>
+<title>TestNG:  Chrome Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Chrome Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>24/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Jul 09 18:34:53 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>267 seconds (267505 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.bstackdemo.tests.ProductTest.productListingTest()'><b>productListingTest</b><br>Test class: com.bstackdemo.tests.ProductTest<br>Test method: Verify home page and product listing</td>
+<td></td>
+<td>4</td>
+<td>com.bstackdemo.tests.ProductTest@512535ff</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CartTest.addTwoProductsTest()'><b>addTwoProductsTest</b><br>Test class: com.bstackdemo.tests.CartTest<br>Test method: Add two different products</td>
+<td></td>
+<td>8</td>
+<td>com.bstackdemo.tests.CartTest@71529963</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.ProductTest.lowToHighSortTest()'><b>lowToHighSortTest</b><br>Test class: com.bstackdemo.tests.ProductTest<br>Test method: Verify low-to-high sorting</td>
+<td></td>
+<td>10</td>
+<td>com.bstackdemo.tests.ProductTest@512535ff</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CartTest.removeProductTest()'><b>removeProductTest</b><br>Test class: com.bstackdemo.tests.CartTest<br>Test method: Remove product from cart</td>
+<td></td>
+<td>8</td>
+<td>com.bstackdemo.tests.CartTest@71529963</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CompatibilityTest.responsiveLayoutTest()'><b>responsiveLayoutTest</b><br>Test class: com.bstackdemo.tests.CompatibilityTest<br>Test method: Verify responsive layout</td>
+<td></td>
+<td>4</td>
+<td>com.bstackdemo.tests.CompatibilityTest@22295ec4</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.ProductTest.appleFilterTest()'><b>appleFilterTest</b><br>Test class: com.bstackdemo.tests.ProductTest<br>Test method: Verify Apple vendor filter</td>
+<td></td>
+<td>8</td>
+<td>com.bstackdemo.tests.ProductTest@512535ff</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.missingCheckoutFieldTest()'><b>missingCheckoutFieldTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Parameters: lastName</td>
+<td></td>
+<td>14</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.missingCheckoutFieldTest()'><b>missingCheckoutFieldTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Parameters: pincode</td>
+<td></td>
+<td>14</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.LoginTest.loginDataDrivenTest()'><b>loginDataDrivenTest</b><br>Test class: com.bstackdemo.tests.LoginTest<br>Parameters: demouser, testingisfun99, success</td>
+<td></td>
+<td>10</td>
+<td>com.bstackdemo.tests.LoginTest@5b1ebf56</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CartTest.cartQuantityTotalTest()'><b>cartQuantityTotalTest</b><br>Test class: com.bstackdemo.tests.CartTest<br>Test method: Verify cart total changes</td>
+<td></td>
+<td>7</td>
+<td>com.bstackdemo.tests.CartTest@71529963</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.missingCheckoutFieldTest()'><b>missingCheckoutFieldTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Parameters: state</td>
+<td></td>
+<td>14</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.LoginTest.registrationAndEmailValidationTest()'><b>registrationAndEmailValidationTest</b><br>Test class: com.bstackdemo.tests.LoginTest<br>Test method: Registration availability and email validation</td>
+<td></td>
+<td>4</td>
+<td>com.bstackdemo.tests.LoginTest@5b1ebf56</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.missingCheckoutFieldTest()'><b>missingCheckoutFieldTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Parameters: firstName</td>
+<td></td>
+<td>13</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.checkoutPageTest()'><b>checkoutPageTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Test method: Verify checkout page opens</td>
+<td></td>
+<td>12</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.validShippingDetailsTest()'><b>validShippingDetailsTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Test method: Verify valid shipping details</td>
+<td></td>
+<td>14</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CompatibilityTest.screenshotUtilityTest()'><b>screenshotUtilityTest</b><br>Test class: com.bstackdemo.tests.CompatibilityTest<br>Test method: Verify screenshot utility</td>
+<td></td>
+<td>4</td>
+<td>com.bstackdemo.tests.CompatibilityTest@22295ec4</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.LoginTest.loginDataDrivenTest()'><b>loginDataDrivenTest</b><br>Test class: com.bstackdemo.tests.LoginTest<br>Parameters: invalid_user, testingisfun99, failure</td>
+<td></td>
+<td>9</td>
+<td>com.bstackdemo.tests.LoginTest@5b1ebf56</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CartTest.addProductToCartTest()'><b>addProductToCartTest</b><br>Test class: com.bstackdemo.tests.CartTest<br>Test method: Add product and verify cart</td>
+<td></td>
+<td>5</td>
+<td>com.bstackdemo.tests.CartTest@71529963</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.LoginTest.loginDataDrivenTest()'><b>loginDataDrivenTest</b><br>Test class: com.bstackdemo.tests.LoginTest<br>Parameters: demouser, wrong_password, failure</td>
+<td></td>
+<td>10</td>
+<td>com.bstackdemo.tests.LoginTest@5b1ebf56</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.LoginTest.loginDataDrivenTest()'><b>loginDataDrivenTest</b><br>Test class: com.bstackdemo.tests.LoginTest<br>Parameters: locked_user, testingisfun99, failure</td>
+<td></td>
+<td>10</td>
+<td>com.bstackdemo.tests.LoginTest@5b1ebf56</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.ProductTest.highToLowSortTest()'><b>highToLowSortTest</b><br>Test class: com.bstackdemo.tests.ProductTest<br>Test method: Verify high-to-low sorting</td>
+<td></td>
+<td>10</td>
+<td>com.bstackdemo.tests.ProductTest@512535ff</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.LoginTest.logoutTest()'><b>logoutTest</b><br>Test class: com.bstackdemo.tests.LoginTest<br>Test method: Verify successful logout</td>
+<td></td>
+<td>9</td>
+<td>com.bstackdemo.tests.LoginTest@5b1ebf56</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CompatibilityTest.browserCompatibilityTest()'><b>browserCompatibilityTest</b><br>Test class: com.bstackdemo.tests.CompatibilityTest<br>Test method: Verify browser compatibility</td>
+<td></td>
+<td>4</td>
+<td>com.bstackdemo.tests.CompatibilityTest@22295ec4</td></tr>
+<tr>
+<td title='com.bstackdemo.tests.CheckoutTest.missingCheckoutFieldTest()'><b>missingCheckoutFieldTest</b><br>Test class: com.bstackdemo.tests.CheckoutTest<br>Parameters: address</td>
+<td></td>
+<td>14</td>
+<td>com.bstackdemo.tests.CheckoutTest@61a88b8c</td></tr>
+</table><p>
+</body>
+</html>

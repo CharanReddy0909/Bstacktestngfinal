@@ -1,64 +1,36 @@
-# BStackDemo TestNG Parallel Maven Project
+# BStackDemo Selenium TestNG Automation Framework
 
-This is a TestNG-only Java Selenium Maven project for BStackDemo.
+## Technologies
 
-## What it contains
+- Java 17
+- Selenium WebDriver
+- TestNG
+- Maven
+- Page Object Model
+- Log4j 2
+- Apache POI
+- Excel Data-Driven Testing
+- TestNG Listeners
+- Parallel Browser Execution
 
-- Java Selenium automation
-- TestNG-only test cases, no Cucumber feature files
-- Parallel execution on Chrome and Edge using `testng.xml`
-- Browser-specific driver handled by Selenium Manager
-- Real-time pincode lookup through browser-based Postal PIN Code API tab
-- Email validation using browser HTML5 validation plus regex
-- Failure screenshots saved under `screenshots/`
-- TestNG reports generated under `target/testng-reports/`
+## Browsers
 
-## Project structure
+- Chrome
+- Edge
+- Firefox support available in DriverFactory
 
-```text
-bstackdemo-testng-parallel
-├── pom.xml
-├── testng.xml
-├── README.md
-└── src/test
-    ├── java/com/bstackdemo
-    │   ├── base
-    │   │   ├── BaseTest.java
-    │   │   └── DriverFactory.java
-    │   ├── listeners
-    │   │   └── TestListener.java
-    │   ├── tests
-    │   │   └── BStackDemoTest.java
-    │   └── utils
-    │       ├── ConfigReader.java
-    │       ├── ElementUtil.java
-    │       ├── ScreenshotUtil.java
-    │       └── ValidationUtil.java
-    └── resources
-        └── config.properties
-```
+## Project Design
 
-## How to run
+- BaseTest manages test setup and teardown.
+- DriverFactory creates browser instances.
+- ThreadLocal supports parallel execution.
+- Page classes contain locators and browser actions.
+- Test classes contain assertions and test logic.
+- ExcelUtil reads test data from Excel.
+- Log4j records execution information.
+- TestListener captures screenshots for failed tests.
+
+## Run Tests
 
 ```bash
 mvn clean test
-```
-
-This starts Chrome and Edge in parallel because `testng.xml` uses:
-
-```xml
-<suite parallel="tests" thread-count="2">
-```
-
-## Run from Eclipse
-
-1. Import project as Existing Maven Project.
-2. Right-click `pom.xml` → Maven → Update Project.
-3. Right-click `testng.xml` → Run As → TestNG Suite.
-
-## Notes
-
-- Chrome and Edge must be installed.
-- Selenium Manager downloads/uses drivers automatically.
-- Real-time pincode tests need internet access from the browser.
-- If Edge driver download is blocked, update Edge or allow Selenium Manager network access.

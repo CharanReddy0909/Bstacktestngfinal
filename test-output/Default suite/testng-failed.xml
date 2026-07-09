@@ -3,23 +3,41 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.bstackdemo.tests.BStackDemoTest">
+      <class name="com.bstackdemo.tests.CartTest">
         <methods>
-          <include name="TC062_TO_TC064_browserCompatibilityAndResponsive"/>
-          <include name="TC058_TO_TC061_frameworkChecks"/>
-          <include name="TC032_TO_TC038_cartQuantityTotalAndRemove"/>
-          <include name="TC025_TO_TC031_cartAddAndView"/>
-          <include name="TC018_TO_TC021_productVendorFilters"/>
-          <include name="TC056_TO_TC057_logoutAndSecurity"/>
-          <include name="TC039_TO_TC055_checkoutAddressPincodeAndOrder"/>
-          <include name="TC001_TO_TC005_registrationAndEmailValidation"/>
-          <include name="TC022_TO_TC024_productSort"/>
-          <include name="TC013_TO_TC017_homePageAndProductListing"/>
-          <include name="TC006_TO_TC012_loginAuthenticationAndLogout"/>
+          <include name="removeProductTest"/>
+          <include name="addProductToCartTest"/>
+          <include name="addTwoProductsTest"/>
           <include name="tearDown"/>
           <include name="setUp"/>
         </methods>
-      </class> <!-- com.bstackdemo.tests.BStackDemoTest -->
+      </class> <!-- com.bstackdemo.tests.CartTest -->
+      <class name="com.bstackdemo.tests.ProductTest">
+        <methods>
+          <include name="lowToHighSortTest"/>
+          <include name="appleFilterTest"/>
+          <include name="highToLowSortTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.bstackdemo.tests.ProductTest -->
+      <class name="com.bstackdemo.tests.LoginTest">
+        <methods>
+          <include name="loginDataDrivenTest" invocation-numbers="0 1 2 3"/>
+          <include name="logoutTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.bstackdemo.tests.LoginTest -->
+      <class name="com.bstackdemo.tests.CheckoutTest">
+        <methods>
+          <include name="validShippingDetailsTest"/>
+          <include name="checkoutPageTest"/>
+          <include name="missingCheckoutFieldTest" invocation-numbers="0 1 2 3 4"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.bstackdemo.tests.CheckoutTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
